@@ -11,8 +11,6 @@
 | B | 0 |
 | A | Smoothness |
 
-С vertex paint тулом никак не связан.
-
 ## Как пользоваться
 
 1. `Tools → Mask Map Packer`.
